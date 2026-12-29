@@ -10,14 +10,19 @@ __pycache__/
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Generated outputs
+# Generated outputs & local figure/report exports
 outputs/
+*.pdf
+*.png
+*.svg
+*.html
 
-# Local data & scratch files
-Export Data 2026-09-18-H6.csv
-2026-11-09-mb2xstar.csv
+# Local data, personal analysis folders & scratch notebooks
+globin_analysis/
 .other/
-analyze_spectra.ipynb
+*.csv
+*.ipynb
+!uvvis_workflow.ipynb
 
 # Editor backup / undo files (Vim, etc.)
 *~
